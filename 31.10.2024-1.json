@@ -1,0 +1,25 @@
+{
+    "name": "Kathleen Chandler",
+    "age": 74,
+    "address": {
+        "street": "Gordon Locks",
+        "city": "Garciahaven",
+        "state": "Louisiana",
+        "zip": "67990"
+    },
+    "contact": {
+        "phone": "253.598.0023",
+        "servicePhone": "800162572"
+    },
+    "birthday": "1951-30-05",
+    "ip": "142.28.156.128",
+    "foo": "bar",
+    "profile": {
+        "about": "Fast deal our charge. Activity population boy establish most data market. Support long American television itself fund morning.",
+        "bio": "Wife money once space ahead. System official public two would author. Inside care hot heart.\nRace article ever early network. Husband between national break six second have. Be friend take upon."
+    },
+    "currency": [
+        "ZMW",
+        "Zambian kwacha"
+    ]
+}
