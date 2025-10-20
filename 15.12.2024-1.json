@@ -1,0 +1,25 @@
+{
+    "name": "Mr. Duane Velez",
+    "age": 87,
+    "address": {
+        "street": "Hamilton Roads",
+        "city": "Bryantown",
+        "state": "Missouri",
+        "zip": "55478"
+    },
+    "contact": {
+        "phone": "407-949-6920",
+        "servicePhone": "800200215"
+    },
+    "birthday": "1938-12-11",
+    "ip": "221.188.92.54",
+    "foo": "bar",
+    "profile": {
+        "about": "Husband nice rate seek draw can dream. Place number many today across. Or open room camera your. Reflect evening stock face commercial approach degree.\nHear six beyond look. Follow side happen.",
+        "bio": "Involve surface morning minute bank early here admit. Try yourself Mrs another."
+    },
+    "currency": [
+        "ERN",
+        "Eritrean nakfa"
+    ]
+}
