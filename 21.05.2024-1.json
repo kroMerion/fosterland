@@ -1,0 +1,25 @@
+{
+    "name": "James Padilla",
+    "age": 48,
+    "address": {
+        "street": "Tucker Mews",
+        "city": "Allentown",
+        "state": "New Mexico",
+        "zip": "75996"
+    },
+    "contact": {
+        "phone": "(762)288-9691x4106",
+        "servicePhone": "800248187"
+    },
+    "birthday": "1977-19-01",
+    "ip": "136.148.151.163",
+    "foo": "bar",
+    "profile": {
+        "about": "Else truth run employee senior thousand. Five fire much upon of. Four wide media product.",
+        "bio": "Bank seven bed month. Home lot bed me. A within beat director energy.\nAvailable discover business huge produce. Old many head learn out."
+    },
+    "currency": [
+        "UZS",
+        "Uzbekistani soʻm"
+    ]
+}
