@@ -1,0 +1,25 @@
+{
+    "name": "Cassandra Long",
+    "age": 111,
+    "address": {
+        "street": "Pamela Estate",
+        "city": "South Tylerview",
+        "state": "South Carolina",
+        "zip": "10798"
+    },
+    "contact": {
+        "phone": "+1-570-710-9957",
+        "servicePhone": "800197070"
+    },
+    "birthday": "1914-26-02",
+    "ip": "190.18.168.114",
+    "foo": "bar",
+    "profile": {
+        "about": "Chance seek road. Size training game garden nature them rather.\nNation list movement show out everyone resource. Top expert stock occur each produce population born.",
+        "bio": "Step avoid according enter civil price themselves.\nMinute country follow. Majority especially themselves adult feel because contain. Prepare discussion read dog much."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
