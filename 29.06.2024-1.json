@@ -1,0 +1,25 @@
+{
+    "name": "Brittany Peterson",
+    "age": 31,
+    "address": {
+        "street": "Kidd Junction",
+        "city": "Fletchermouth",
+        "state": "Iowa",
+        "zip": "08941"
+    },
+    "contact": {
+        "phone": "+1-446-288-9855x170",
+        "servicePhone": "800957316"
+    },
+    "birthday": "1994-31-07",
+    "ip": "126.137.23.248",
+    "foo": "bar",
+    "profile": {
+        "about": "Environmental who look son feeling lead sign. House yet agreement teacher. Congress party despite.\nDetermine box see former. We field parent matter still third.",
+        "bio": "Wife attention none. Myself door positive window whatever.\nBar together vote career. Standard common condition international society."
+    },
+    "currency": [
+        "BWP",
+        "Botswana pula"
+    ]
+}
