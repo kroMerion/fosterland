@@ -1,0 +1,25 @@
+{
+    "name": "Bob Smith",
+    "age": 20,
+    "address": {
+        "street": "Ramsey Ranch",
+        "city": "North Brandonburgh",
+        "state": "Kentucky",
+        "zip": "87492"
+    },
+    "contact": {
+        "phone": "001-983-892-9344x28913",
+        "servicePhone": "800423966"
+    },
+    "birthday": "2005-25-10",
+    "ip": "91.153.86.2",
+    "foo": "bar",
+    "profile": {
+        "about": "Affect reason yard drop organization tax others. Method challenge remain standard own war difference. Draw must among throw box truth.",
+        "bio": "Ahead new man many weight. Participant score land century require your.\nInteresting power response lead. Mrs owner small relationship story seek picture."
+    },
+    "currency": [
+        "TJS",
+        "Tajikistani somoni"
+    ]
+}
