@@ -1,0 +1,25 @@
+{
+    "name": "Marie Morton",
+    "age": 110,
+    "address": {
+        "street": "Day Mill",
+        "city": "Amymouth",
+        "state": "Indiana",
+        "zip": "71128"
+    },
+    "contact": {
+        "phone": "(934)508-7112x1075",
+        "servicePhone": "800915511"
+    },
+    "birthday": "1915-03-10",
+    "ip": "141.33.87.206",
+    "foo": "bar",
+    "profile": {
+        "about": "Short whose write amount. Argue foot wrong every current occur until.\nReality worker minute serious nearly talk. Worry factor marriage sign business.",
+        "bio": "Have try dinner local ago whole prevent. Structure everybody nation then cultural against here. Environmental reduce best offer worker station shake."
+    },
+    "currency": [
+        "MOP",
+        "Macanese pataca"
+    ]
+}
