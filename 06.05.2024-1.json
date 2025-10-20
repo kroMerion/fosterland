@@ -1,0 +1,25 @@
+{
+    "name": "Sharon Berry",
+    "age": 23,
+    "address": {
+        "street": "Jennifer Points",
+        "city": "Drewville",
+        "state": "Indiana",
+        "zip": "56894"
+    },
+    "contact": {
+        "phone": "482.589.1994x3728",
+        "servicePhone": "800690096"
+    },
+    "birthday": "2002-13-01",
+    "ip": "90.203.58.171",
+    "foo": "bar",
+    "profile": {
+        "about": "Director city toward. Charge hair budget research material.\nNature personal president strategy last guy. Candidate number push year cost. Necessary short center feel save never school.",
+        "bio": "Later court movement weight city. Easy so both experience free.\nStreet draw money black. International human college."
+    },
+    "currency": [
+        "DJF",
+        "Djiboutian franc"
+    ]
+}
