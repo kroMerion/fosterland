@@ -1,0 +1,25 @@
+{
+    "name": "Lisa Garcia",
+    "age": 46,
+    "address": {
+        "street": "Ritter Plains",
+        "city": "Lake Nicholasbury",
+        "state": "Idaho",
+        "zip": "03227"
+    },
+    "contact": {
+        "phone": "350.547.9147x564",
+        "servicePhone": "800056730"
+    },
+    "birthday": "1979-08-04",
+    "ip": "54.45.220.115",
+    "foo": "bar",
+    "profile": {
+        "about": "Second the total character large. Energy song century employee research heart. Find dream party product improve environment up.",
+        "bio": "Believe member democratic role third.\nBoth white apply election also man sell. When business certainly ready store. Hotel learn spend true."
+    },
+    "currency": [
+        "STD",
+        "São Tomé and Príncipe dobra"
+    ]
+}
